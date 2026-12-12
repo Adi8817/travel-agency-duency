@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safarnama Journeys | Holidays across India and beyond</title>
+  <meta name="description" content="Book personalised domestic and international holiday packages with Safarnama Journeys.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <nav class="navbar navbar-expand-xl" aria-label="Main navigation">
+    <div class="container-custom nav-wrap">
+      <a class="navbar-brand" href="#top" aria-label="Safarnama Journeys home"><img src="assets/images/logo.svg" alt="Safarnama Journeys" width="172" height="40"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><i class="bi bi-list"></i></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link active" href="#top">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#destinations" role="button" data-bs-toggle="dropdown" aria-expanded="false">Destinations</a>
+            <ul class="dropdown-menu mega-sm">
+              <li><a class="dropdown-item" href="#destinations" data-region-link="india">Domestic destinations</a></li>
+              <li><a class="dropdown-item" href="#destinations" data-region-link="intl">International destinations</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#packages" role="button" data-bs-toggle="dropdown" aria-expanded="false">Holiday Packages</a>
+            <ul class="dropdown-menu mega-sm">
+              <li><a class="dropdown-item" href="#packages" data-filter-link="india">Domestic tours</a></li>
+              <li><a class="dropdown-item" href="#packages" data-filter-link="intl">International tours</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#experiences">Experiences</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="nav-phone" href="tel:+919876543210"><i class="bi bi-telephone"></i><span>+91 98765 43210</span></a>
+          <a class="btn btn-brand" href="#explore">Plan your trip</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-stage">
+    <div class="collage collage-l" aria-hidden="true">
+      <img class="c1" src="assets/images/dubai.jpg" alt="" loading="lazy">
+      <img class="c2" src="assets/images/dal.jpg" alt="" loading="lazy">
+      <img class="c3" src="assets/images/goa.jpg" alt="" loading="lazy">
+      <img class="c4" src="assets/images/kerala.jpg" alt="" loading="lazy">
+    </div>
+    <div class="hero-center">
+      <p class="hero-kicker">Tailored holidays across India and beyond</p>
+      <h1 id="hero-title">Your Next Journey,<br><span class="hl">Perfectly Personalised!</span></h1>
+      <p class="hero-sub">Explore unforgettable journeys and expertly curated holiday experiences.</p>
+    </div>
+    <div class="collage collage-r" aria-hidden="true">
+      <img class="c1" src="assets/images/switzerland.jpg" alt="" loading="lazy">
+      <img class="c2" src="assets/images/maldives.jpg" alt="" loading="lazy">
+      <img class="c3" src="assets/images/jaipur.jpg" alt="" loading="lazy">
+      <img class="c4" src="assets/images/singapore.jpg" alt="" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- Destination categories -->
+<nav class="quick" aria-label="Destination categories">
+  <div class="container-custom quick-wrap">
+    <button type="button" class="cat-arrow" data-scroll="-1" aria-label="Scroll categories left"><i class="bi bi-chevron-left"></i></button>
+    <ul class="quick-row">
+        <li><button type="button" class="cat is-active"  aria-pressed="true"><i class="bi bi-stars"></i><span>Explore</span></button></li>
+        <li><button type="button" class="cat" data-region="india" aria-pressed="false"><i class="bi bi-flag"></i><span>India</span></button></li>
+        <li><button type="button" class="cat" data-region="intl" aria-pressed="false"><i class="bi bi-globe-europe-africa"></i><span>Europe</span></button></li>
+        <li><button type="button" class="cat" data-region="intl" aria-pressed="false"><i class="bi bi-sunrise"></i><span>Japan</span></button></li>
+        <li><button type="button" class="cat" data-region="intl" aria-pressed="false"><i class="bi bi-building"></i><span>Singapore</span></button></li>
+        <li><button type="button" class="cat" data-region="intl" aria-pressed="false"><i class="bi bi-water"></i><span>Maldives</span></button></li>
+        <li><button type="button" class="cat" data-region="intl" aria-pressed="false"><i class="bi bi-buildings"></i><span>Dubai</span></button></li>
+        <li><button type="button" class="cat" data-region="intl" aria-pressed="false"><i class="bi bi-sun"></i><span>Thailand</span></button></li>
+        <li><button type="button" class="cat" data-region="intl" aria-pressed="false"><i class="bi bi-tree"></i><span>Vietnam</span></button></li>
+        <li><button type="button" class="cat" data-region="intl" aria-pressed="false"><i class="bi bi-flower1"></i><span>Bali</span></button></li>
+    </ul>
+    <button type="button" class="cat-arrow" data-scroll="1" aria-label="Scroll categories right"><i class="bi bi-chevron-right"></i></button>
+  </div>
+</nav>
+
+<!-- Search -->
+<section class="search-section">
+  <div class="container-custom search-wrap">
+    <div class="search-card">
+      <div class="search-tabs" role="tablist" aria-label="Trip type">
+        <button type="button" class="search-tab is-active" role="tab" aria-selected="true">Holidays</button>
+        <button type="button" class="search-tab" role="tab" aria-selected="false" data-filter-link="india">Domestic</button>
+        <button type="button" class="search-tab" role="tab" aria-selected="false" data-filter-link="intl">International</button>
+      </div>
+      <form class="search-form" id="searchForm" novalidate>
+        <div class="search-grid">
+          <div class="s-cell s-dest"><label for="searchDest">Where to?</label><input id="searchDest" type="text" placeholder="Destination or experience" required></div>
+          <div class="s-cell"><label for="searchDate">Travel date</label><input id="searchDate" type="date"></div>
+          <div class="s-cell"><label for="searchTravellers">Travellers</label><select id="searchTravellers"><option>1 traveller</option><option selected>2 travellers</option><option>3–4 travellers</option><option>5+ travellers</option></select></div>
+          <div class="s-cell"><label for="searchCategory">Category</label><select id="searchCategory"><option>All categories</option><option>Adventure</option><option>Luxury</option><option>Romance</option><option>Family</option><option>Culture</option></select></div>
+          <div class="s-cell s-mobile"><label for="searchMobile">Contact number</label><div class="s-phone"><span class="s-code">+91</span><input id="searchMobile" type="tel" inputmode="numeric" maxlength="10" placeholder="Enter your mobile number" autocomplete="tel-national" required></div></div>
+          <button class="btn btn-brand s-submit" type="submit"><i class="bi bi-headset"></i> Search &amp; Get Assistance</button>
+        </div>
+        <p class="search-hint" id="searchHint" aria-live="polite"></p>
+        <p class="wa-line"><i class="bi bi-whatsapp"></i> Prefer chatting? <a href="https://wa.me/919876543210" target="_blank" rel="noopener">Message us on WhatsApp</a></p>
+      </form>
+    </div>
+    <ul class="chips" aria-label="Popular searches">
+      <li class="chips-label">Popular</li>
+      <li><a href="#destinations">Kashmir</a></li>
+      <li><a href="#destinations">Ladakh</a></li>
+      <li><a href="#destinations">Kerala</a></li>
+      <li><a href="#destinations">Bali</a></li>
+      <li><a href="#destinations">Maldives</a></li>
+      <li><a href="#destinations">Thailand</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Destinations -->
+<section class="section" id="destinations" aria-labelledby="dest-title">
+  <div class="container-custom">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">Destinations</p>
+        <h2 id="dest-title">Explore destinations that inspire <span class="hl">you</span></h2>
+        <p>From mountains to tropical beaches, places worth travelling for.</p>
+      </div>
+      <div class="seg" role="tablist" aria-label="Destination region">
+        <button type="button" class="seg-btn is-active" data-region="india" role="tab" aria-selected="true">India</button>
+        <button type="button" class="seg-btn" data-region="intl" role="tab" aria-selected="false">International</button>
+      </div>
+    </div>
+
+    <div class="dest-row" data-panel="india">
+      <a class="dest-card" href="#packages"><img src="assets/images/dal.jpg" alt="Dal Lake, Kashmir" loading="lazy"><div class="dest-body"><h3>Kashmir</h3><p>Houseboats, meadows and snow peaks.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+      <a class="dest-card" href="#packages"><img src="assets/images/ladakh.jpg" alt="Ladakh mountain road" loading="lazy"><div class="dest-body"><h3>Ladakh</h3><p>High passes and monastery mornings.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+      <a class="dest-card" href="#packages"><img src="assets/images/kerala.jpg" alt="Kerala backwaters" loading="lazy"><div class="dest-body"><h3>Kerala</h3><p>Slow canal days and coastal evenings.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+      <a class="dest-card" href="#packages"><img src="assets/images/jaipur.jpg" alt="Rajasthan palace" loading="lazy"><div class="dest-body"><h3>Rajasthan</h3><p>Forts, havelis and desert dusk.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+      <a class="dest-card" href="#packages"><img src="assets/images/himachal.jpg" alt="Himachal Pradesh village" loading="lazy"><div class="dest-body"><h3>Himachal Pradesh</h3><p>Pine hill towns and easy walks.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+      <a class="dest-card" href="#packages"><img src="assets/images/meghalaya.jpg" alt="Meghalaya waterfall" loading="lazy"><div class="dest-body"><h3>Meghalaya</h3><p>Root bridges and misty green hills.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+      <a class="dest-card" href="#packages"><img src="assets/images/goa.jpg" alt="Goa beach at sunset" loading="lazy"><div class="dest-body"><h3>Goa</h3><p>Palm-lined beaches and old towns.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+      <a class="dest-card" href="#packages"><img src="assets/images/andaman.jpg" alt="Andaman beach" loading="lazy"><div class="dest-body"><h3>Andaman</h3><p>White sand and reef-clear water.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+    </div>
+
+    <div class="dest-row" data-panel="intl" hidden>
+      <a class="dest-card" href="#packages"><img src="assets/images/bali.jpg" alt="Bali rice terraces" loading="lazy"><div class="dest-body"><h3>Bali</h3><p>Terraced fields and temple mornings.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+      <a class="dest-card" href="#packages"><img src="assets/images/thailand.jpg" alt="Thai temple" loading="lazy"><div class="dest-body"><h3>Thailand</h3><p>Temples, markets and island days.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+      <a class="dest-card" href="#packages"><img src="assets/images/maldives.jpg" alt="Maldives overwater villas" loading="lazy"><div class="dest-body"><h3>Maldives</h3><p>Overwater villas and lagoon calm.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+      <a class="dest-card" href="#packages"><img src="assets/images/switzerland.jpg" alt="Swiss alpine village" loading="lazy"><div class="dest-body"><h3>Switzerland</h3><p>Alpine villages and lake trains.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+      <a class="dest-card" href="#packages"><img src="assets/images/singapore.jpg" alt="Singapore skyline" loading="lazy"><div class="dest-body"><h3>Singapore</h3><p>Gardens, food and city nights.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+      <a class="dest-card" href="#packages"><img src="assets/images/vietnam.jpg" alt="Vietnam coastline" loading="lazy"><div class="dest-body"><h3>Vietnam</h3><p>Coastal roads and old streets.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+      <a class="dest-card" href="#packages"><img src="assets/images/dubai.jpg" alt="Dubai skyline" loading="lazy"><div class="dest-body"><h3>Dubai</h3><p>Desert dunes and city views.</p><span class="dest-go">Explore destination <i class="bi bi-arrow-right"></i></span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- Experiences -->
+<section class="section section-tint" id="experiences" aria-labelledby="exp-title">
+  <div class="container-custom">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">Travel styles</p>
+        <h2 id="exp-title">Find your next <span class="hl">unforgettable</span> experience</h2>
+        <p>Pick a travel style and we will shape the trip around it.</p>
+      </div>
+    </div>
+    <div class="exp-grid">
+      <a class="exp-tile" href="#packages"><img src="assets/images/trek.jpg" alt="Hikers on a mountain trail" loading="lazy"><span>Adventure Travel</span></a>
+      <a class="exp-tile" href="#packages"><img src="assets/images/resort_villa.jpg" alt="Luxury resort villa" loading="lazy"><span>Luxury Holidays</span></a>
+      <a class="exp-tile" href="#packages"><img src="assets/images/maldives.jpg" alt="Overwater villas on a lagoon" loading="lazy"><span>Romantic Getaways</span></a>
+      <a class="exp-tile" href="#packages"><img src="assets/images/family.jpg" alt="Family on a beach" loading="lazy"><span>Family Vacations</span></a>
+      <a class="exp-tile" href="#packages"><img src="assets/images/andaman.jpg" alt="Beach holiday" loading="lazy"><span>Beach Holidays</span></a>
+      <a class="exp-tile" href="#packages"><img src="assets/images/elephant.jpg" alt="Elephant in a Kerala landscape" loading="lazy"><span>Wildlife Experiences</span></a>
+      <a class="exp-tile" href="#packages"><img src="assets/images/jaipur.jpg" alt="Heritage palace courtyard" loading="lazy"><span>Cultural Tours</span></a>
+      <a class="exp-tile" href="#packages"><img src="assets/images/mountain_lake.jpg" alt="Calm mountain lake" loading="lazy"><span>Weekend Getaways</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Packages -->
+<section class="section" id="packages" aria-labelledby="pkg-title">
+  <div class="container-custom">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">Holiday packages</p>
+        <h2 id="pkg-title">Handpicked trips worth <span class="hl">travelling for</span></h2>
+        <p>Price on request. Share your dates and a planner will send a tailored quote.</p>
+      </div>
+      <div class="chip-filter" role="group" aria-label="Filter packages">
+        <button type="button" class="is-active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="india" aria-pressed="false">Domestic</button>
+        <button type="button" data-filter="intl" aria-pressed="false">International</button>
+      </div>
+    </div>
+    <div class="pkg-grid" id="pkgGrid">
+      <article class="pkg-card" data-cat="india">
+        <div class="pkg-media"><img src="assets/images/dal.jpg" alt="Dal Lake at dawn, Srinagar" loading="lazy"><span class="pkg-days">6 Days</span></div>
+        <div class="pkg-body"><p class="pkg-loc"><i class="bi bi-geo-alt"></i> Kashmir</p><h3>Magical Kashmir Escape</h3><p class="pkg-desc">Houseboat nights on Dal Lake and gentle meadow walks.</p></div>
+        <div class="pkg-foot"><span class="pkg-price">Price on request</span><div class="pkg-btns"><a class="btn btn-outline-brand btn-sm" href="#contact">View details</a><a class="btn btn-brand btn-sm" href="#contact">Enquire now</a></div></div>
+      </article>
+      <article class="pkg-card" data-cat="india">
+        <div class="pkg-media"><img src="assets/images/ladakh.jpg" alt="Ladakh mountain road" loading="lazy"><span class="pkg-days">7 Days</span></div>
+        <div class="pkg-body"><p class="pkg-loc"><i class="bi bi-geo-alt"></i> Ladakh</p><h3>Leh Ladakh Adventure</h3><p class="pkg-desc">High passes, monasteries and star-filled desert nights.</p></div>
+        <div class="pkg-foot"><span class="pkg-price">Price on request</span><div class="pkg-btns"><a class="btn btn-outline-brand btn-sm" href="#contact">View details</a><a class="btn btn-brand btn-sm" href="#contact">Enquire now</a></div></div>
+      </article>
+      <article class="pkg-card" data-cat="india">
+        <div class="pkg-media"><img src="assets/images/kerala.jpg" alt="Kerala backwaters" loading="lazy"><span class="pkg-days">5 Days</span></div>
+        <div class="pkg-body"><p class="pkg-loc"><i class="bi bi-geo-alt"></i> Kerala</p><h3>Kerala Backwater Experience</h3><p class="pkg-desc">Canal houseboats, coconut groves and slow mornings.</p></div>
+        <div class="pkg-foot"><span class="pkg-price">Price on request</span><div class="pkg-btns"><a class="btn btn-outline-brand btn-sm" href="#contact">View details</a><a class="btn btn-brand btn-sm" href="#contact">Enquire now</a></div></div>
+      </article>
+      <article class="pkg-card" data-cat="india">
+        <div class="pkg-media"><img src="assets/images/jaipur.jpg" alt="Rajasthan palace" loading="lazy"><span class="pkg-days">7 Days</span></div>
+        <div class="pkg-body"><p class="pkg-loc"><i class="bi bi-geo-alt"></i> Rajasthan</p><h3>Rajasthan Royal Heritage Tour</h3><p class="pkg-desc">Forts, palace stays and a desert evening in the dunes.</p></div>
+        <div class="pkg-foot"><span class="pkg-price">Price on request</span><div class="pkg-btns"><a class="btn btn-outline-brand btn-sm" href="#contact">View details</a><a class="btn btn-brand btn-sm" href="#contact">Enquire now</a></div></div>
+      </article>
+      <article class="pkg-card" data-cat="intl">
+        <div class="pkg-media"><img src="assets/images/bali.jpg" alt="Bali rice terraces" loading="lazy"><span class="pkg-days">6 Days</span></div>
+        <div class="pkg-body"><p class="pkg-loc"><i class="bi bi-geo-alt"></i> Bali, Indonesia</p><h3>Bali Tropical Getaway</h3><p class="pkg-desc">Terraced rice fields, temple mornings and beach sunsets.</p></div>
+        <div class="pkg-foot"><span class="pkg-price">Price on request</span><div class="pkg-btns"><a class="btn btn-outline-brand btn-sm" href="#contact">View details</a><a class="btn btn-brand btn-sm" href="#contact">Enquire now</a></div></div>
+      </article>
+      <article class="pkg-card" data-cat="intl">
+        <div class="pkg-media"><img src="assets/images/dubai.jpg" alt="Dubai city skyline" loading="lazy"><span class="pkg-days">5 Days</span></div>
+        <div class="pkg-body"><p class="pkg-loc"><i class="bi bi-geo-alt"></i> Dubai, UAE</p><h3>Dubai City Experience</h3><p class="pkg-desc">Skyline evenings, desert dunes and marina walks.</p></div>
+        <div class="pkg-foot"><span class="pkg-price">Price on request</span><div class="pkg-btns"><a class="btn btn-outline-brand btn-sm" href="#contact">View details</a><a class="btn btn-brand btn-sm" href="#contact">Enquire now</a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Explore India -->
+<section class="section" aria-labelledby="india-title">
+  <div class="container-custom">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">Explore India</p>
+        <h2 id="india-title">India has more <span class="hl">stories</span> to tell</h2>
+        <p>Landscapes, coastlines and heritage cities, all within reach of one trip.</p>
+      </div>
+    </div>
+    <div class="india-grid">
+      <a class="india-tile it-big" href="#packages"><img src="assets/images/sikkim.jpg" alt="Sikkim mountain valley" loading="lazy"><span>Himalayan landscapes</span></a>
+      <a class="india-tile" href="#packages"><img src="assets/images/kerala.jpg" alt="Kerala backwaters" loading="lazy"><span>Kerala backwaters</span></a>
+      <a class="india-tile" href="#packages"><img src="assets/images/jaipur.jpg" alt="Rajasthan heritage" loading="lazy"><span>Rajasthan heritage</span></a>
+      <a class="india-tile" href="#packages"><img src="assets/images/meghalaya.jpg" alt="Meghalaya waterfall" loading="lazy"><span>Meghalaya waterfalls</span></a>
+      <a class="india-tile" href="#packages"><img src="assets/images/andaman.jpg" alt="Andaman beach" loading="lazy"><span>Andaman beaches</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Why -->
+<section class="section section-tint" aria-labelledby="why-title">
+  <div class="container-custom">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">Our promise</p>
+        <h2 id="why-title">Why <span class="hl">travel with us</span></h2>
+        <p>Planned around you, from the first call to the journey home.</p>
+      </div>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><span class="why-icon"><i class="bi bi-map"></i></span><h3>Personalised planning</h3><p>Itineraries shaped around your dates, pace and budget.</p></div>
+      <div class="why-card"><span class="why-icon"><i class="bi bi-stars"></i></span><h3>Curated experiences</h3><p>Stays and activities chosen by planners who know the route.</p></div>
+      <div class="why-card"><span class="why-icon"><i class="bi bi-headset"></i></span><h3>Dedicated assistance</h3><p>One point of contact before and during your trip.</p></div>
+      <div class="why-card"><span class="why-icon"><i class="bi bi-check2-circle"></i></span><h3>Hassle-free holidays</h3><p>Transfers, stays and permits handled for you.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- International -->
+<section class="section" aria-labelledby="intl-title">
+  <div class="container-custom">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">International</p>
+        <h2 id="intl-title">Your passport to <span class="hl">extraordinary</span> journeys</h2>
+        <p>Seven favourite international escapes, planned from India.</p>
+      </div>
+      <a class="btn btn-outline-brand" href="#contact">Explore international trips</a>
+    </div>
+    <div class="intl-row">
+      <a class="intl-card" href="#contact"><img src="assets/images/maldives.jpg" alt="Maldives overwater villas" loading="lazy"><span>Maldives</span></a>
+      <a class="intl-card" href="#contact"><img src="assets/images/singapore.jpg" alt="Singapore skyline at night" loading="lazy"><span>Singapore</span></a>
+      <a class="intl-card" href="#contact"><img src="assets/images/switzerland.jpg" alt="Swiss alpine village" loading="lazy"><span>Switzerland</span></a>
+      <a class="intl-card" href="#contact"><img src="assets/images/vietnam.jpg" alt="Vietnam coastline" loading="lazy"><span>Vietnam</span></a>
+      <a class="intl-card" href="#contact"><img src="assets/images/thailand.jpg" alt="Thai temple" loading="lazy"><span>Thailand</span></a>
+      <a class="intl-card" href="#contact"><img src="assets/images/bali.jpg" alt="Bali rice terraces" loading="lazy"><span>Bali</span></a>
+      <a class="intl-card" href="#contact"><img src="assets/images/dubai.jpg" alt="Dubai city skyline" loading="lazy"><span>Dubai</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="section section-tint" aria-labelledby="gal-title">
+  <div class="container-custom">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">Inspiration</p>
+        <h2 id="gal-title">Moments that make you want to <span class="hl">travel</span></h2>
+        <p>Mountains, beaches, wildlife and the places in between.</p>
+      </div>
+    </div>
+    <div class="gal-grid">
+      <img class="g-a" src="assets/images/mountain_lake.jpg" alt="Mountain lake" loading="lazy">
+      <img class="g-b" src="assets/images/rafting.jpg" alt="White-water rafting" loading="lazy">
+      <img class="g-c" src="assets/images/palace_hotel.jpg" alt="Heritage palace hotel" loading="lazy">
+      <img class="g-d" src="assets/images/paragliding.jpg" alt="Paragliding over hills" loading="lazy">
+      <img class="g-e" src="assets/images/yoga.jpg" alt="Morning yoga by the water" loading="lazy">
+      <img class="g-f" src="assets/images/elephant.jpg" alt="Elephant in a Kerala landscape" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="container-custom about-grid">
+    <div class="about-media"><img src="assets/images/traveller.jpg" alt="Traveller looking over a valley" loading="lazy"></div>
+    <div class="about-copy">
+      <p class="sec-kicker">About us</p>
+      <h2 id="about-title">Travel that feels <span class="hl">personal</span>, from the first conversation</h2>
+      <p>Safarnama Journeys designs domestic and international holidays for couples, families and small groups. Each trip has one dedicated planner who stays with you from the first call to the journey home.</p>
+      <div class="about-actions"><a class="btn btn-brand" href="#contact">Learn more</a><a class="btn btn-outline-brand" href="#contact">Talk to a planner</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="reviews" aria-labelledby="test-title">
+  <div class="container-custom">
+    <div class="rv-head">
+      <div>
+        <p class="rv-eyebrow">Traveller stories</p>
+        <h2 id="test-title" class="rv-title">Experiences Shared by Travellers</h2>
+        <p class="rv-note"><i class="bi bi-info-circle-fill"></i> Sample testimonials for layout only. Replace with verified client reviews.</p>
+      </div>
+      <div class="rv-controls">
+        <button type="button" class="rv-btn" data-rv="-1" aria-label="Previous reviews"><i class="bi bi-arrow-left"></i></button>
+        <button type="button" class="rv-btn" data-rv="1" aria-label="Next reviews"><i class="bi bi-arrow-right"></i></button>
+      </div>
+    </div>
+    <div class="rv-track" id="rvTrack" tabindex="0" aria-label="Traveller reviews">
+      <article class="rv-card">
+        <div class="rv-stars" aria-label="Sample rating, five stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+        <p class="rv-text">“Clear planning from the start. The houseboat stay and the drive over the pass were arranged without any fuss.”</p>
+        <div class="rv-divider"></div>
+        <div class="rv-person"><span class="rv-avatar" aria-hidden="true">GA</span><div><strong>Sample Guest A</strong><span class="rv-loc"><i class="bi bi-geo-alt-fill"></i>Kashmir</span></div></div>
+      </article>
+      <article class="rv-card">
+        <div class="rv-stars" aria-label="Sample rating, five stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+        <p class="rv-text">“Relaxed pace, sensible stays and one contact who always replied quickly.”</p>
+        <div class="rv-divider"></div>
+        <div class="rv-person"><span class="rv-avatar" aria-hidden="true">GB</span><div><strong>Sample Guest B</strong><span class="rv-loc"><i class="bi bi-geo-alt-fill"></i>Kerala</span></div></div>
+      </article>
+      <article class="rv-card">
+        <div class="rv-stars" aria-label="Sample rating, five stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+        <p class="rv-text">“The itinerary balanced temples, beaches and free time very well.”</p>
+        <div class="rv-divider"></div>
+        <div class="rv-person"><span class="rv-avatar" aria-hidden="true">GC</span><div><strong>Sample Guest C</strong><span class="rv-loc"><i class="bi bi-geo-alt-fill"></i>Bali</span></div></div>
+      </article>
+      <article class="rv-card">
+        <div class="rv-stars" aria-label="Sample rating, five stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+        <p class="rv-text">“Questions were answered before we had to ask them. The planner stayed involved through the whole trip.”</p>
+        <div class="rv-divider"></div>
+        <div class="rv-person"><span class="rv-avatar" aria-hidden="true">GD</span><div><strong>Sample Guest D</strong><span class="rv-loc"><i class="bi bi-geo-alt-fill"></i>Rajasthan</span></div></div>
+      </article>
+      <article class="rv-card">
+        <div class="rv-stars" aria-label="Sample rating, five stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+        <p class="rv-text">“Well organised transfers and comfortable stays. Every stop started on time.”</p>
+        <div class="rv-divider"></div>
+        <div class="rv-person"><span class="rv-avatar" aria-hidden="true">GE</span><div><strong>Sample Guest E</strong><span class="rv-loc"><i class="bi bi-geo-alt-fill"></i>Andaman</span></div></div>
+      </article>
+      <article class="rv-card">
+        <div class="rv-stars" aria-label="Sample rating, five stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+        <p class="rv-text">“A simple itinerary with thoughtful pacing, and a team that stayed reachable throughout.”</p>
+        <div class="rv-divider"></div>
+        <div class="rv-person"><span class="rv-avatar" aria-hidden="true">GF</span><div><strong>Sample Guest F</strong><span class="rv-loc"><i class="bi bi-geo-alt-fill"></i>Himachal Pradesh</span></div></div>
+      </article>
+    </div>
+    <div class="rv-dots" id="rvDots"></div>
+  </div>
+</section>
+
+<!-- Enquiry -->
+<section class="enquire" id="contact" aria-labelledby="cta-title">
+  <div class="container-custom">
+    <div class="enq-head">
+      <p class="sec-kicker">Enquiry</p>
+      <h2 id="cta-title">Let’s make your next <span class="hl">journey</span> unforgettable</h2>
+      <p>Tell us where you want to go. A planner will reply with a tailored plan within one working day.</p>
+    </div>
+    <ul class="enq-contacts">
+      <li><span class="enq-ic"><i class="bi bi-telephone"></i></span><div><small>Call or WhatsApp</small><a href="tel:+919876543210">+91 98765 43210</a></div></li>
+      <li><span class="enq-ic"><i class="bi bi-envelope"></i></span><div><small>Email</small><a href="mailto:hello@safarnamajourneys.com">hello@safarnamajourneys.com</a></div></li>
+      <li><span class="enq-ic"><i class="bi bi-geo-alt"></i></span><div><small>Office</small><span>204, Horizon Tower, Connaught Place, New Delhi 110001</span></div></li>
+    </ul>
+    <div class="enq-split">
+      <div class="enq-photos" aria-hidden="true">
+        <img src="assets/images/rafting.jpg" alt="" loading="lazy">
+        <img src="assets/images/resort_villa.jpg" alt="" loading="lazy">
+        <img src="assets/images/paragliding.jpg" alt="" loading="lazy">
+      </div>
+      <form class="enq-card" id="enquiryForm" novalidate>
+        <div class="enq-form-head"><h3>Tell us about your trip</h3><p>Share a few details so we can plan around your dates.</p></div>
+        <div class="row g-3">
+          <div class="col-md-6 f-field"><label for="fName">Full name</label><input id="fName" type="text" required><div class="invalid-msg">Please enter your name.</div></div>
+          <div class="col-md-6 f-field"><label for="fEmail">Email</label><input id="fEmail" type="email" required><div class="invalid-msg">Please enter a valid email.</div></div>
+          <div class="col-md-6 f-field"><label for="fPhone">Phone</label><input id="fPhone" type="tel" required pattern="[0-9+ ]{10,15}"><div class="invalid-msg">Please enter a valid phone number.</div></div>
+          <div class="col-md-6 f-field"><label for="fDest">Destination of interest</label><select id="fDest" required><option value="">Select a destination</option><option>Kashmir</option><option>Ladakh</option><option>Kerala</option><option>Rajasthan</option><option>Bali</option><option>Maldives</option><option>Other</option></select><div class="invalid-msg">Please choose a destination.</div></div>
+          <div class="col-12 f-field"><label for="fMsg">Message</label><textarea id="fMsg" rows="3" required></textarea><div class="invalid-msg">Please add a short message.</div></div>
+        </div>
+        <div class="enq-foot">
+          <button class="btn btn-brand btn-lg" type="submit">Submit enquiry</button>
+          <p class="form-success" id="formSuccess" role="status" hidden>Thank you. Your enquiry is received and a planner will contact you soon.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container-custom">
+    <div class="foot-cta">
+      <div>
+        <p class="foot-cta-title">Ready for your next journey?</p>
+        <p class="foot-cta-sub">Talk to a planner. We will reply within one working day.</p>
+      </div>
+      <div class="foot-cta-actions">
+        <a class="btn btn-brand" href="#contact">Plan your trip</a>
+        <a class="btn btn-ghost-light" href="https://wa.me/919876543210" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> WhatsApp us</a>
+      </div>
+    </div>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="assets/images/logo-light.svg" alt="Safarnama Journeys" width="172" height="40">
+        <p>Personalised domestic and international holidays, with one dedicated planner from first call to journey home.</p>
+        <div class="social">
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="https://wa.me/919876543210" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+      <nav aria-label="Destinations"><h3>Destinations</h3><a href="#destinations">Kashmir</a><a href="#destinations">Ladakh</a><a href="#destinations">Kerala</a><a href="#destinations">Rajasthan</a><a href="#destinations">Bali</a><a href="#destinations">Maldives</a></nav>
+      <nav aria-label="Holiday packages"><h3>Holiday packages</h3><a href="#packages">Domestic tours</a><a href="#packages">International tours</a><a href="#experiences">Adventure travel</a><a href="#experiences">Luxury holidays</a><a href="#experiences">Beach holidays</a></nav>
+      <nav aria-label="Company"><h3>Company</h3><a href="#top">Home</a><a href="#about">About us</a><a href="#experiences">Experiences</a><a href="#contact">Contact</a></nav>
+      <div class="foot-contact">
+        <h3>Contact</h3>
+        <a href="tel:+919876543210"><i class="bi bi-telephone"></i> +91 98765 43210</a>
+        <a href="mailto:hello@safarnamajourneys.com"><i class="bi bi-envelope"></i> hello@safarnamajourneys.com</a>
+        <p><i class="bi bi-geo-alt"></i> 204, Horizon Tower, Connaught Place, New Delhi 110001</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Safarnama Journeys. All rights reserved.</span>
+      <span class="foot-legal"><a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a></span>
+      <span class="foot-credit">Designed &amp; Developed by <a href="#">Duency</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
